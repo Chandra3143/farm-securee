@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="Notifications">
+
+        <SwitchPreferenceCompat
+            app:key="breeding_notifications"
+            app:title="Breeding Alerts"
+            app:summary="Receive notifications for breeding events"
+            app:defaultValue="true" />
+
+        <SwitchPreferenceCompat
+            app:key="calving_notifications"
+            app:title="Calving Alerts"
+            app:summary="Receive notifications for calving events"
+            app:defaultValue="true" />
+
+        <SwitchPreferenceCompat
+            app:key="milking_notifications"
+            app:title="Milking Alerts"
+            app:summary="Receive notifications for milking events"
+            app:defaultValue="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Theme">
+
+        <ListPreference
+            app:key="theme"
+            app:title="App Theme"
+            app:summary="Select the app's color theme"
+            app:entries="@array/theme_entries"
+            app:entryValues="@array/theme_values"
+            app:defaultValue="system" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="About">
+
+        <Preference
+            app:key="about"
+            app:title="About FarmManager"
+            app:summary="Version 1.0" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

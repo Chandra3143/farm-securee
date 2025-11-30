@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Miniproject">
+
+        <activity
+            android:name=".LoginSelectionActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="false">
+        </activity>
+        <activity
+            android:name=".OwnerSignupActivity"
+            android:exported="false">
+        </activity>
+        <activity
+            android:name=".OwnerForgotPasswordActivity"
+            android:exported="false">
+        </activity>
+        <activity
+            android:name=".OwnerLoginActivity"
+            android:exported="false">
+        </activity>
+        <activity
+            android:name=".EmployeeLoginActivity"
+            android:exported="false">
+        </activity>
+        <activity
+            android:name=".EmployeeForgotPasswordActivity"
+            android:exported="false">
+        </activity>
+        <activity
+            android:name=".OwnerDashboardActivity"
+            android:exported="false">
+        </activity>
+        <activity
+            android:name=".AlertsActivity"
+            android:exported="false">
+        </activity>
+        <activity
+            android:name=".EmployeeDashboardActivity"
+            android:exported="false">
+        </activity>
+        <activity
+            android:name=".EmployeeManagementActivity"
+            android:exported="true">
+        </activity>
+        <activity
+            android:name=".LandActivity"
+            android:exported="false">
+        </activity>
+        <activity
+            android:name=".AnimalsActivity"
+            android:exported="false">
+        </activity>
+        <activity
+            android:name=".BreedingActivity"
+            android:exported="false">
+        </activity>
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false">
+        </activity>
+        <activity
+            android:name=".MeatActivity"
+            android:exported="false">
+        </activity>
+
+        <service android:name=".LocationService" />
+
+        <service
+            android:name=".MyFirebaseMessagingService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <activity
+            android:name=".TrackEmployeeActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

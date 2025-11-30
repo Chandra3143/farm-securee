@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="logo_initial_offset">24dp</dimen>
+    <dimen name="title_initial_offset">16dp</dimen>
+    <dimen name="input_initial_offset">32dp</dimen>
+    <dimen name="button_initial_offset">24dp</dimen>
+</resources>

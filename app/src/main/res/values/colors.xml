@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#386A20</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorPrimaryContainer">#B9F69E</color>
+    <color name="colorOnPrimaryContainer">#002200</color>
+    <color name="colorSecondary">#55624C</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorSecondaryContainer">#DAE7CB</color>
+    <color name="colorOnSecondaryContainer">#131F0D</color>
+    <color name="colorTertiary">#386666</color>
+    <color name="colorOnTertiary">#FFFFFF</color>
+    <color name="colorTertiaryContainer">#BBEBEB</color>
+    <color name="colorOnTertiaryContainer">#002020</color>
+    <color name="colorError">#BA1A1A</color>
+    <color name="colorOnError">#FFFFFF</color>
+    <color name="colorErrorContainer">#FFDAD6</color>
+    <color name="colorOnErrorContainer">#410002</color>
+    <color name="colorBackground">#FDFDF5</color>
+    <color name="colorOnBackground">#1A1C18</color>
+    <color name="colorSurface">#FDFDF5</color>
+    <color name="colorOnSurface">#1A1C18</color>
+    <color name="colorSurfaceVariant">#E0E4D6</color>
+    <color name="colorOnSurfaceVariant">#44483E</color>
+    <color name="colorOutline">#74796D</color>
+
+    <color name="colorPrimaryDark">#9EE080</color>
+    <color name="colorOnPrimaryDark">#00390A</color>
+    <color name="colorPrimaryContainerDark">#20510A</color>
+    <color name="colorOnPrimaryContainerDark">#B9F69E</color>
+    <color name="colorSecondaryDark">#BFCBAD</color>
+    <color name="colorOnSecondaryDark">#283422</color>
+    <color name="colorSecondaryContainerDark">#3E4A37</color>
+    <color name="colorOnSecondaryContainerDark">#DAE7CB</color>
+    <color name="colorTertiaryDark">#A0CFCF</color>
+    <color name="colorOnTertiaryDark">#003737</color>
+    <color name="colorTertiaryContainerDark">#1E4E4E</color>
+    <color name="colorOnTertiaryContainerDark">#BBEBEB</color>
+    <color name="colorErrorDark">#FFB4AB</color>
+    <color name="colorOnErrorDark">#690005</color>
+    <color name="colorErrorContainerDark">#93000A</color>
+    <color name="colorOnErrorContainerDark">#FFDAD6</color>
+    <color name="colorBackgroundDark">#1A1C18</color>
+    <color name="colorOnBackgroundDark">#E3E3DC</color>
+    <color name="colorSurfaceDark">#1A1C18</color>
+    <color name="colorOnSurfaceDark">#E3E3DC</color>
+    <color name="colorSurfaceVariantDark">#44483E</color>
+    <color name="colorOnSurfaceVariantDark">#C4C8BB</color>
+    <color name="colorOutlineDark">#8E9286</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

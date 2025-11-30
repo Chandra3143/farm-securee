@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@drawable/ic_dashboard"
+            android:title="Dashboard"
+            android:checked="true"/>
+
+        <item
+            android:id="@+id/nav_alerts"
+            android:icon="@drawable/ic_alerts"
+            android:title="Alerts"
+            app:actionLayout="@layout/menu_item_alerts_badge" />
+
+        <item
+            android:id="@+id/nav_employees"
+            android:icon="@drawable/ic_employees"
+            android:title="Employees" />
+
+        <item
+            android:id="@+id/nav_land"
+            android:icon="@drawable/ic_land"
+            android:title="Land" />
+
+        <item
+            android:id="@+id/nav_animals"
+            android:icon="@drawable/ic_animals"
+            android:title="Animals" />
+
+        <item
+            android:id="@+id/nav_medication"
+            android:icon="@drawable/ic_medication"
+            android:title="Medication" />
+
+        <item
+            android:id="@+id/nav_breeding"
+            android:icon="@drawable/ic_breeding"
+            android:title="Breeding" />
+
+        <item
+            android:id="@+id/nav_meat_animals"
+            android:icon="@drawable/ic_animals"
+            android:title="Meat Animals" />
+
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_settings"
+            android:title="Settings" />
+    </group>
+
+    <item android:title="Account">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="Logout" />
+        </menu>
+    </item>
+
+</menu>
